@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MetaClean | Image Privacy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">MetaClean<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#upload">Remove Metadata</a>
+        </div>
+    </nav>
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">IMAGE PRIVACY, SIMPLIFIED</span>
+            <h1>Protect Your Photos.<br>
+                <span>Keep Your Privacy.</span>
+            </h1>
+            <p>
+                Your photos may contain more information than you think.
+                Discover hidden image metadata and remove it effortlessly.
+            </p>
+            <a href="#upload" class="hero-button">
+                Get Started
+            </a>
+        </div>
+    </header>
+    <main>
+        <section class="upload-section" id="upload">
+            <div class="section-heading">
+                <span>STEP 01</span>
+                <h2>Clean Your Image</h2>
+                <p>Upload an image to inspect and remove its hidden metadata.</p>
+            </div>
+            <div class="upload-box">
+                <div class="upload-icon">↑</div>
+                <h3>Upload Your Image</h3>
+                <p>
+                    Select a JPEG or PNG image from your device.
+                </p>
+                <input type="file" id="imageInput" accept="image/png, image/jpeg" multiple>
+                <div class="quality-control">
+                    <label for="qualitySlider">
+                        Image Quality: <span id="qualityValue">90%</span>
+                    </label>
+                    <input type="range" id="qualitySlider" min="10" max="100" value="90">
+                </div>
+                <div class="resize-controls">
+                    <h3>Image Dimensions</h3>
+                    <p>Set the maximum dimensions for your cleaned image.</p>
+                    <div class="dimension-inputs">
+                        <div>
+                            <label for="maxWidth">Maximum Width (px)</label>
+                            <input type="number" id="maxWidth" min="1" placeholder="e.g. 1920">
+                        </div>
+                        <div>
+                            <label for="maxHeight">Maximum Height (px)</label>
+                            <input type="number" id="maxHeight" min="1" placeholder="e.g. 1080">
+                        </div>
+                        <div>
+                            <label for="outputFormat">Output Format</label>
+                            <select id="outputFormat">
+                                <option value="image/png">PNG</option>
+                                <option value="image/jpeg">JPEG</option>
+                                <option value="image/webp">WebP</option>
+                            </select>
+                        </div>
+                    </div>
+                    <p class="resize-note">
+                        Leave blank to keep the original dimension.
+                    </p>
+                </div>
+                <p class="upload-note">
+                    Supported formats: JPG and PNG
+                </p>
+            </div>
+        </section>
+        <section class="batch-results-section" id="batchResultsSection">
+            <div class="section-heading">
+                <span>IMAGE PROCESSING</span>
+                <h2>Your Processed Images</h2>
+                <p>View metadata reports and compare your original and cleaned images.</p>
+            </div>
+            <div class="batch-summary" id="batchSummary"></div>
+            <div class="batch-results-grid" id="batchResults"></div>
+            <div class="batch-download">
+                <button id="downloadAllButton">
+                    Download All Images
+                </button>
+            </div>
+        </section>
+        <section class="features-section" id="features">
+            <div class="section-heading">
+                <span>WHY METACLEAN?</span>
+                <h2>Your Privacy Matters</h2>
+                <p>Simple tools to help you understand and protect your image privacy.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Metadata Detection</h3>
+                    <p>
+                        Discover hidden information such as camera details,
+                        image properties and GPS data when available.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3>Privacy Protection</h3>
+                    <p>
+                        Create a cleaned copy of your image without
+                        its original embedded metadata.
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <h3>Simple Processing</h3>
+                    <p>
+                        Upload, inspect, clean and download your image
+                        through one simple interface.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="logo">MetaClean<span>.</span></div>
+        <p>
+            Protecting your image privacy, one photo at a time.
+        </p>
+        <p class="copyright">
+            © 2026 MetaClean. All rights reserved.
+        </p>
+    </footer>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
