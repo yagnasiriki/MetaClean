@@ -1,6 +1,8 @@
+
 {
   "scripts": {
-    "start": "vite"
+    "start": "vite",
+    "build": "vite build"
   },
   "dependencies": {
     "exifreader": "^4.58.0",
@@ -10,3 +12,4 @@
     "vite": "^8.4.4"
   }
 }
+
